@@ -1,0 +1,15 @@
+CS2 Lab v3.1 - Feito por -LaranjaAzul (https://www.youtube.com/@laranjaazul532)
+
+1. Extraia a pasta e execute CS2Lab.exe (aceite o pedido de administrador).
+2. Deixe aberto durante a partida. Aperte F8 (ou o botao) quando travar.
+3. O X da janela so MINIMIZA. Para encerrar de verdade (e poder apagar a pasta) use o botao "FECHAR APLICACAO".
+4. Aba "Hardware" identifica o seu PC. Aba "Relatorio" gera os arquivos em CS2Lab-Relatorios.
+5. Aba "Console do CS2" mostra o console.log do jogo (adicione -condebug nas opcoes de inicializacao do CS2 na Steam).
+
+Novidades da v3.1: aba Console mostra o log completo; removido "travar clock" da NVIDIA; mudancas de resolucao
+nao contam mais como travadas; "Modo leve" (coleta detalhada a cada 3 s + prioridade baixa) para nao pesar durante a partida.
+
+A janela usa o WebView2 (Windows 11 / Edge). Se faltar, o app oferece instalar (precisa de internet, ~2 MB).
+Para forcar o modo Edge/Chrome: CS2Lab.exe -browser
+Se algo falhar, envie %TEMP%\cs2lab.log e %TEMP%\cs2lab-webview.log (Win+R, digite %TEMP%).
+Tweaks alteram o Windows: todos ficam no Historico com botao Desfazer. Use por sua conta e risco.
